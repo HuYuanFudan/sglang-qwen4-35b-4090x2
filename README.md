@@ -1,15 +1,26 @@
 # sglang-qwen4-35b-4090x2
 
-Qwen4-35B-A3B（NVFP4）在 **2 × RTX 4090 24GB（TP=2）** 上运行 SGLang 的适配版，基于上游 [yhfgyyf/sglang-Qwen4-35B-A3B-4090](https://github.com/yhfgyyf/sglang-Qwen4-35B-A3B-4090) `v2.7.0`（commit `de92b56`）。
+> **两张消费级 RTX 4090 24GB，把 Qwen4-35B-A3B 的 262K 长上下文服务真正跑起来。**
+>
+> Run Qwen4-35B-A3B with a 262K context on two consumer RTX 4090s: TP=2, NVFP4, DFlash2 speculative decoding, GPU/host tiered KV cache, SM89 kernel fixes, one-command scripts, Docker, and reproducible real-workload benchmarks.
 
-重点文档：
+这是一个面向 **2 × RTX 4090 24GB** 的 SGLang 适配、容量工程与实测复现仓库，基于上游 [yhfgyyf/sglang-Qwen4-35B-A3B-4090](https://github.com/yhfgyyf/sglang-Qwen4-35B-A3B-4090) `v2.7.0`（commit `de92b56`）。我们不只给出启动命令，还把显存边界、并发上限、prefill/decode 吞吐、长上下文容量和 TP=2 内核问题完整测出来、记下来、复现掉。
 
-- **完整真实负载测速报告**：[REPORT.md](REPORT.md)（原始脚本、数据、日志和图表在 [stress/](stress/)）
-- **改动清单（相对上游 v2.7.0）**：[docs/CHANGES_vs_upstream.md](docs/CHANGES_vs_upstream.md)
-- **服务使用说明（启动 / 并发 / 上下文上下限）**：[docs/Qwen4_service_guide.md](docs/Qwen4_service_guide.md)
-- **24GB 适配说明**：[docs/24GB_2x4090.md](docs/24GB_2x4090.md)
-- **24GB 适配技术报告（显存、Lazy-Host KV、TP=2 缺陷）**：[docs/24GB_2x4090_bench.md](docs/24GB_2x4090_bench.md)
-- **上游原始 README**：[docs/UPSTREAM_README.md](docs/UPSTREAM_README.md) / [docs/UPSTREAM_README_zh.md](docs/UPSTREAM_README_zh.md)
+## 30 秒看懂成果
+
+- 🧠 **模型组合**：Qwen4-35B-A3B MoE（35B 总参 / A3B 激活）NVFP4 主模型，搭配 DFlash2-FP8 草稿模型做投机解码。
+- 📏 **长上下文**：单请求最大 **262,144 tokens**；FP4 KV 热层与 pinned host 冷层共同构成约 **2,809,920 slots** 的逻辑 KV 池。
+- ⚡ **实测吞吐**：真实 coding/chat 语料下，单流 prefill 峰值约 **15.3K tok/s**，单流 decode 最高 **501 tok/s**，16 路聚合 decode 约 **1.40–1.47K tok/s**。
+- 👥 **并发口径**：实际可运行并发为 **16**，超出部分进入 FCFS 队列；不把调度器申请值误报成真实并发能力。
+- 🩹 **关键修复**：修正 QSA 自定义注意力路径中按 TP=1 写死的 head 数假设，解决 TP=2 lazy-host KV 缓存污染后输出 `<|reserved_token_248319|>` 并循环的问题。
+- 🧪 **完整复现**：[REPORT.md](REPORT.md) 与 [stress/](stress/) 保留压测脚本、原始结果、服务日志和图表；[docs/](docs/) 记录显存分配、Lazy-Host KV、容量扫描和逐文件改动。
+- 🚀 **开箱即用**：提供 [启动脚本](scripts/launch_server_24g.sh)、[smoke 测试](scripts/smoke_24g.sh)、[Docker 方案](docker/Dockerfile) 和 [中文服务手册](docs/Qwen4_service_guide.md)。
+
+**适合谁**：想用消费级双卡私有化部署 Qwen4 长上下文/高并发服务的工程师；需要适配 SGLang、SM89 与 TP=2 的研究者；以及要评估 KV 容量、排队边界、prefill/decode 相互影响的 Agent 和性能测试流程。
+
+> 以上数字来自特定硬件、模型版本、语料与调度参数。长 prefill 会显著抢占 decode 时间片，host 冷层 KV 也会带来性能下降；它们是实测参考，不是所有上下文长度和并发组合下的保证值。
+
+**快速入口**：[完整测速报告](REPORT.md) · [相对上游改动](docs/CHANGES_vs_upstream.md) · [服务使用说明](docs/Qwen4_service_guide.md) · [24GB 适配说明](docs/24GB_2x4090.md) · [显存与 KV 技术报告](docs/24GB_2x4090_bench.md) · [上游 README](docs/UPSTREAM_README_zh.md)
 
 ## 当前配置摘要
 
