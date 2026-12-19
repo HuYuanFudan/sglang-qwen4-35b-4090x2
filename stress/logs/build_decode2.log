@@ -1,0 +1,10 @@
+You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+sharegpt convs (clean, ends-with-user): 3483
+issues: 50
+code files: 90 total chars 4150437
+conv_info: 2952
+conv token p50/p90/p99/max: 1237 1984 3389 27489
+decode pool coding 24
+decode pool chat 24
+decode pool reasoning 12
+DONE

@@ -1,0 +1,34 @@
+[prefill] coding L=   512 rep=0 pt=   623 ttft=0.200s prefill=3.11K tok/s d_prefill=623.0 hit=0.0 ok=True
+[prefill] coding L=   512 rep=1 pt=   623 ttft=0.182s prefill=3.43K tok/s d_prefill=623.0 hit=0.0 ok=True
+[prefill] coding L=  1024 rep=0 pt=  1201 ttft=0.192s prefill=6.26K tok/s d_prefill=1201.0 hit=0.0 ok=True
+[prefill] coding L=  1024 rep=1 pt=  1201 ttft=0.182s prefill=6.59K tok/s d_prefill=1201.0 hit=0.0 ok=True
+[prefill] coding L=  2048 rep=0 pt=  2040 ttft=0.188s prefill=10.88K tok/s d_prefill=2040.0 hit=0.0 ok=True
+[prefill] coding L=  2048 rep=1 pt=  2040 ttft=0.190s prefill=10.76K tok/s d_prefill=2040.0 hit=0.0 ok=True
+[prefill] coding L=  4096 rep=0 pt=  4090 ttft=0.286s prefill=14.32K tok/s d_prefill=4090.0 hit=0.0 ok=True
+[prefill] coding L=  4096 rep=1 pt=  4090 ttft=0.282s prefill=14.50K tok/s d_prefill=4090.0 hit=0.0 ok=True
+[prefill] coding L=  8192 rep=0 pt=  8185 ttft=0.566s prefill=14.47K tok/s d_prefill=8185.0 hit=0.0 ok=True
+[prefill] coding L=  8192 rep=1 pt=  8185 ttft=0.540s prefill=15.16K tok/s d_prefill=8185.0 hit=0.0 ok=True
+[prefill] coding L= 16384 rep=0 pt= 16384 ttft=1.071s prefill=15.30K tok/s d_prefill=16384.0 hit=0.0 ok=True
+[prefill] coding L= 16384 rep=1 pt= 16384 ttft=1.070s prefill=15.31K tok/s d_prefill=16384.0 hit=0.0 ok=True
+[prefill] coding L= 32768 rep=0 pt= 32751 ttft=2.136s prefill=15.33K tok/s d_prefill=32751.0 hit=0.0 ok=True
+[prefill] coding L= 32768 rep=1 pt= 32751 ttft=2.134s prefill=15.35K tok/s d_prefill=32751.0 hit=0.0 ok=True
+[prefill] coding L= 65536 rep=0 pt= 65528 ttft=4.286s prefill=15.29K tok/s d_prefill=65528.0 hit=0.0 ok=True
+[prefill] coding L= 65536 rep=1 pt= 65528 ttft=4.289s prefill=15.28K tok/s d_prefill=65528.0 hit=0.0 ok=True
+[prefill] coding L=131072 rep=0 pt=131071 ttft=8.677s prefill=15.11K tok/s d_prefill=131071.0 hit=0.0 ok=True
+[prefill] chat   L=   512 rep=0 pt=   511 ttft=0.192s prefill=2.66K tok/s d_prefill=511.0 hit=0.0 ok=True
+[prefill] chat   L=   512 rep=1 pt=   511 ttft=0.183s prefill=2.79K tok/s d_prefill=511.0 hit=0.0 ok=True
+[prefill] chat   L=  1024 rep=0 pt=  1023 ttft=0.181s prefill=5.65K tok/s d_prefill=1023.0 hit=0.0 ok=True
+[prefill] chat   L=  1024 rep=1 pt=  1023 ttft=0.190s prefill=5.40K tok/s d_prefill=1023.0 hit=0.0 ok=True
+[prefill] chat   L=  2048 rep=0 pt=  2048 ttft=0.180s prefill=11.38K tok/s d_prefill=2048.0 hit=0.0 ok=True
+[prefill] chat   L=  2048 rep=1 pt=  2048 ttft=0.182s prefill=11.24K tok/s d_prefill=2048.0 hit=0.0 ok=True
+[prefill] chat   L=  4096 rep=0 pt=  4045 ttft=0.280s prefill=14.44K tok/s d_prefill=4045.0 hit=0.0 ok=True
+[prefill] chat   L=  4096 rep=1 pt=  4045 ttft=0.281s prefill=14.39K tok/s d_prefill=4045.0 hit=0.0 ok=True
+[prefill] chat   L=  8192 rep=0 pt=  8437 ttft=0.708s prefill=11.91K tok/s d_prefill=8437.0 hit=0.0 ok=True
+[prefill] chat   L=  8192 rep=1 pt=  8437 ttft=0.703s prefill=12.00K tok/s d_prefill=8437.0 hit=0.0 ok=True
+[prefill] chat   L= 16384 rep=0 pt= 16034 ttft=1.055s prefill=15.20K tok/s d_prefill=16034.0 hit=0.0 ok=True
+[prefill] chat   L= 16384 rep=1 pt= 16034 ttft=1.051s prefill=15.26K tok/s d_prefill=16034.0 hit=0.0 ok=True
+[prefill] chat   L= 32768 rep=0 pt= 32069 ttft=2.109s prefill=15.21K tok/s d_prefill=32069.0 hit=0.0 ok=True
+[prefill] chat   L= 32768 rep=1 pt= 32069 ttft=2.137s prefill=15.00K tok/s d_prefill=32069.0 hit=0.0 ok=True
+[prefill] chat   L= 65536 rep=0 pt= 62744 ttft=5.035s prefill=12.46K tok/s d_prefill=78104.0 hit=0.0 ok=True
+[prefill] chat   L= 65536 rep=1 pt= 62744 ttft=3.925s prefill=15.98K tok/s d_prefill=1048.0 hit=62720.0 ok=True
+[prefill] chat   L=131072 rep=0 pt=121252 ttft=8.071s prefill=15.02K tok/s d_prefill=121252.0 hit=0.0 ok=True

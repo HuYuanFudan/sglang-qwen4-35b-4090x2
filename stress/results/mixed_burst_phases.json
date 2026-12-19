@@ -1,0 +1,221 @@
+{
+ "base_D16_P0": {
+  "label": "base_D16_P0",
+  "P": 0,
+  "D": 16,
+  "pf_prompt_tokens": 0,
+  "pf_ttft_p50": null,
+  "pf_ttft_max": null,
+  "dec_e2e_p50": 17.373940891004167,
+  "decode_full_phase": {
+   "dur": 17.95,
+   "pre": 0,
+   "dec": 23846,
+   "steps": 564,
+   "pre_tps": 0,
+   "dec_tps": 1329,
+   "step_hz": 31.4,
+   "accept": 42.28
+  }
+ },
+ "D16_P1_8k": {
+  "label": "D16_P1_8k",
+  "P": 1,
+  "D": 16,
+  "pf_prompt_tokens": 8185,
+  "pf_ttft_p50": 10.746594408003148,
+  "pf_ttft_max": 10.746594408003148,
+  "dec_e2e_p50": 16.179472411997267,
+  "admission_wait_s": 10.2,
+  "decode_full_phase": {
+   "dur": 10.67,
+   "pre": 0,
+   "dec": 15936,
+   "steps": 297,
+   "pre_tps": 0,
+   "dec_tps": 1493,
+   "step_hz": 27.8,
+   "accept": 53.66
+  },
+  "prefill_active_phase": {
+   "dur": 0.1,
+   "pre": 8185,
+   "dec": 111,
+   "steps": 2,
+   "pre_tps": 81040,
+   "dec_tps": 1099,
+   "step_hz": 19.8,
+   "accept": 55.5
+  },
+  "inj_to_pf_done": {
+   "dur": 10.77,
+   "pre": 8185,
+   "dec": 16047,
+   "steps": 299,
+   "pre_tps": 760,
+   "dec_tps": 1489,
+   "step_hz": 27.7,
+   "accept": 53.67
+  }
+ },
+ "D16_P4_32k": {
+  "label": "D16_P4_32k",
+  "P": 4,
+  "D": 16,
+  "pf_prompt_tokens": 130003,
+  "pf_ttft_p50": 16.546628805997898,
+  "pf_ttft_max": 19.144458529975964,
+  "dec_e2e_p50": 25.425990911986446,
+  "admission_wait_s": 11.01,
+  "decode_full_phase": {
+   "dur": 11.49,
+   "pre": 0,
+   "dec": 16021,
+   "steps": 310,
+   "pre_tps": 0,
+   "dec_tps": 1394,
+   "step_hz": 27.0,
+   "accept": 51.68
+  },
+  "prefill_active_phase": {
+   "dur": 7.66,
+   "pre": 130003,
+   "dec": 256,
+   "steps": 6,
+   "pre_tps": 16963,
+   "dec_tps": 33,
+   "step_hz": 0.8,
+   "accept": 42.67
+  },
+  "inj_to_pf_done": {
+   "dur": 19.36,
+   "pre": 130003,
+   "dec": 16513,
+   "steps": 321,
+   "pre_tps": 6716,
+   "dec_tps": 853,
+   "step_hz": 16.6,
+   "accept": 51.44
+  }
+ },
+ "D16_P16_8k": {
+  "label": "D16_P16_8k",
+  "P": 16,
+  "D": 16,
+  "pf_prompt_tokens": 131904,
+  "pf_ttft_p50": 19.480608294019476,
+  "pf_ttft_max": 23.34372262400575,
+  "dec_e2e_p50": 26.31585659101256,
+  "admission_wait_s": 12.82,
+  "decode_full_phase": {
+   "dur": 13.3,
+   "pre": 0,
+   "dec": 18683,
+   "steps": 374,
+   "pre_tps": 0,
+   "dec_tps": 1405,
+   "step_hz": 28.1,
+   "accept": 49.95
+  },
+  "prefill_active_phase": {
+   "dur": 10.08,
+   "pre": 131520,
+   "dec": 1651,
+   "steps": 29,
+   "pre_tps": 13041,
+   "dec_tps": 164,
+   "step_hz": 2.9,
+   "accept": 56.93
+  },
+  "inj_to_pf_done": {
+   "dur": 23.49,
+   "pre": 131520,
+   "dec": 20490,
+   "steps": 407,
+   "pre_tps": 5600,
+   "dec_tps": 872,
+   "step_hz": 17.3,
+   "accept": 50.34
+  }
+ },
+ "D8_P16_8k": {
+  "label": "D8_P16_8k",
+  "P": 16,
+  "D": 8,
+  "pf_prompt_tokens": 131904,
+  "pf_ttft_p50": 4.999928889999865,
+  "pf_ttft_max": 8.97794178899494,
+  "dec_e2e_p50": 21.058833891991526,
+  "admission_wait_s": 0.53,
+  "decode_full_phase": {
+   "dur": 1.01,
+   "pre": 0,
+   "dec": 22,
+   "steps": 1,
+   "pre_tps": 0,
+   "dec_tps": 22,
+   "step_hz": 1.0,
+   "accept": 22.0
+  },
+  "prefill_active_phase": {
+   "dur": 7.97,
+   "pre": 131712,
+   "dec": 389,
+   "steps": 7,
+   "pre_tps": 16530,
+   "dec_tps": 49,
+   "step_hz": 0.9,
+   "accept": 55.57
+  },
+  "inj_to_pf_done": {
+   "dur": 9.08,
+   "pre": 131712,
+   "dec": 556,
+   "steps": 11,
+   "pre_tps": 14512,
+   "dec_tps": 61,
+   "step_hz": 1.2,
+   "accept": 50.55
+  }
+ },
+ "D16_P16_16k": {
+  "label": "D16_P16_16k",
+  "P": 16,
+  "D": 16,
+  "pf_prompt_tokens": 259433,
+  "pf_ttft_p50": 31.090584017001675,
+  "pf_ttft_max": 38.872498817014275,
+  "dec_e2e_p50": 47.57694171649928,
+  "admission_wait_s": 21.48,
+  "decode_full_phase": {
+   "dur": 21.96,
+   "pre": 0,
+   "dec": 33791,
+   "steps": 593,
+   "pre_tps": 0,
+   "dec_tps": 1539,
+   "step_hz": 27.0,
+   "accept": 56.98
+  },
+  "prefill_active_phase": {
+   "dur": 16.93,
+   "pre": 259049,
+   "dec": 1846,
+   "steps": 33,
+   "pre_tps": 15298,
+   "dec_tps": 109,
+   "step_hz": 1.9,
+   "accept": 55.94
+  },
+  "inj_to_pf_done": {
+   "dur": 39.0,
+   "pre": 259049,
+   "dec": 35823,
+   "steps": 629,
+   "pre_tps": 6643,
+   "dec_tps": 919,
+   "step_hz": 16.1,
+   "accept": 56.95
+  }
+ }
+}

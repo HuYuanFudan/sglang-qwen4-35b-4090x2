@@ -17,3 +17,12 @@ build/
 *.sqlite
 # Precompiled .so binaries are bundled in GitHub Release wheels, not tracked in git
 python/sglang/srt/layers/sm89_qwen4_ext/lib/*.so
+
+# Local models, virtualenv and ad-hoc symlink (weights are downloaded separately)
+/model/
+/.venv/
+/models
+
+# Keep the raw logs of the committed benchmark report
+!stress/logs/
+!stress/logs/*.log

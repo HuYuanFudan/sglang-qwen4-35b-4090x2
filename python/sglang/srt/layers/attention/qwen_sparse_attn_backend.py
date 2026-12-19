@@ -1888,8 +1888,7 @@ class QwenSparseAttnBackend(AttentionBackend):
                 q.is_cuda
                 and q.dtype == torch.bfloat16
                 and layer.head_dim == 256
-                and layer.tp_q_head_num == 16
-                and k_cache.shape[1] == 2
+                and layer.tp_q_head_num == k_cache.shape[1] * 8
                 and os.environ.get("SGLANG_QWEN4_SM89_QSA", "1") != "0"
                 and torch.cuda.get_device_capability(q.device) == (8, 9)
             ):
@@ -1918,10 +1917,13 @@ class QwenSparseAttnBackend(AttentionBackend):
                     and (
                         (
                             output_gate.ndim == 3
-                            and output_gate.shape[1] == 16
+                            and output_gate.shape[1] == layer.tp_q_head_num
                             and output_gate.shape[2] == 256
                         )
-                        or (output_gate.ndim == 2 and output_gate.shape[1] == 4096)
+                        or (
+                            output_gate.ndim == 2
+                            and output_gate.shape[1] == layer.tp_q_head_num * 256
+                        )
                     )
                     and os.environ.get("SGLANG_QWEN4_SM89_QSA_FUSE_GATE", "1") != "0"
                 ):
@@ -2567,8 +2569,7 @@ class QwenSparseAttnBackend(AttentionBackend):
             and q.is_cuda
             and q.dtype == torch.bfloat16
             and layer.head_dim == 256
-            and layer.tp_q_head_num == 16
-            and k_buffer.shape[1] == 2
+            and layer.tp_q_head_num == k_buffer.shape[1] * 8
             and os.environ.get("SGLANG_QWEN4_SM89_QSA", "1") != "0"
             and torch.cuda.get_device_capability(q.device) == (8, 9)
         ):
@@ -2601,7 +2602,7 @@ class QwenSparseAttnBackend(AttentionBackend):
                 os.environ.get("SGLANG_QWEN4_SM89_QSA_TC_DEC", "0") == "1"
                 and _qc.dim() == 3
                 and _qc.shape[2] == 256
-                and _qc.shape[1] == 16
+                and _qc.shape[1] == k_buffer.shape[1] * 8
             ):
                 from sglang.srt.layers.sm89_qwen4_p5_helpers import (
                     get_p7_ext,

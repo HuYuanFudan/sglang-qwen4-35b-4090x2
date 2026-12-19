@@ -1,0 +1,3 @@
+[loop ] G8_L8  win=54.9s prefill= 14705 tok/s decode=   74 tok/s steps= 1.6/s acc=45.85 req/s=1.11 running=13.6 q_max=4.0 nG=8 nL=69 G_ttft=1.57s G_e2e=62.6s L_ttft p50=2.3 p90=4.7s foreign=0 chat=77
+[loop ] G12_L4 win=40.0s prefill= 13611 tok/s decode=  146 tok/s steps= 3.2/s acc=45.19 req/s=1.10 running=13.9 q_max=3.0 nG=12 nL=52 G_ttft=1.22s G_e2e=48.4s L_ttft p50=2.1 p90=3.9s foreign=0 chat=64
+[loop ] G4_L12 win=40.0s prefill= 14872 tok/s decode=   55 tok/s steps= 1.1/s acc=52.02 req/s=1.10 running=12.5 q_max=5.0 nG=4 nL=56 G_ttft=1.23s G_e2e=49.5s L_ttft p50=3.6 p90=6.0s foreign=0 chat=60

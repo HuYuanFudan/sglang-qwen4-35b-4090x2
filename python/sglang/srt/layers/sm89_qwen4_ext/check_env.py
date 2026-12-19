@@ -94,7 +94,21 @@ def main(argv: list[str] | None = None) -> int:
         print(f"[WARN] Expected SM89 (RTX 4090), got SM{cc[0]}{cc[1]}; custom SM89 kernels will be skipped.")
         ok = False
     if vram_gib < 44.0:
-        print(f"[WARN] Full 256-expert GPU residency requires 48GB VRAM (detected {vram_gib:.1f} GiB).")
+        n_gpu = torch.cuda.device_count()
+        total_vram_gib = sum(
+            torch.cuda.get_device_properties(i).total_memory for i in range(n_gpu)
+        ) / (1024**3)
+        if n_gpu > 1 and total_vram_gib >= 44.0:
+            print(
+                f"[INFO] {n_gpu} x {vram_gib:.1f} GiB detected ({total_vram_gib:.1f} GiB aggregate). "
+                f"The full 256-expert checkpoint fits with tensor parallel: use --tp {n_gpu} "
+                "(scripts/launch_server_24g.sh)."
+            )
+        else:
+            print(
+                f"[WARN] Full 256-expert GPU residency requires 48GB VRAM "
+                f"(detected {total_vram_gib:.1f} GiB aggregate, or <44 GiB usable)."
+            )
 
     # Host RAM check (PLE N-gram pinned table = ~19.1 GiB + Lazy-Host KV)
     try:

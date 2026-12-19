@@ -1,0 +1,146 @@
+You are using a model of type `qwen4_moe` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+sharegpt convs (clean, ends-with-user): 3483
+issues: 50
+code files: 90 total chars 4150437
+conv_info: 2952
+conv token p50/p90/p99/max: 1237 1984 3389 27489
+coding L=512 i=0 tokens=623
+coding L=512 i=1 tokens=509
+coding L=512 i=2 tokens=705
+coding L=512 i=3 tokens=511
+coding L=512 i=4 tokens=511
+coding L=512 i=5 tokens=512
+coding L=1024 i=0 tokens=1201
+coding L=1024 i=1 tokens=1014
+coding L=1024 i=2 tokens=1020
+coding L=1024 i=3 tokens=1021
+coding L=1024 i=4 tokens=1015
+coding L=1024 i=5 tokens=1024
+coding L=1024 i=6 tokens=1021
+coding L=1024 i=7 tokens=1009
+coding L=1024 i=8 tokens=1258
+coding L=1024 i=9 tokens=1013
+coding L=1024 i=10 tokens=1012
+coding L=1024 i=11 tokens=1019
+coding L=1024 i=12 tokens=1200
+coding L=1024 i=13 tokens=1022
+coding L=1024 i=14 tokens=1022
+coding L=1024 i=15 tokens=1022
+coding L=2048 i=0 tokens=2040
+coding L=2048 i=1 tokens=2043
+coding L=2048 i=2 tokens=2048
+coding L=2048 i=3 tokens=2048
+coding L=2048 i=4 tokens=2041
+coding L=2048 i=5 tokens=2045
+coding L=2048 i=6 tokens=2043
+coding L=2048 i=7 tokens=2086
+coding L=2048 i=8 tokens=2046
+coding L=2048 i=9 tokens=2047
+coding L=2048 i=10 tokens=2044
+coding L=2048 i=11 tokens=2048
+coding L=2048 i=12 tokens=2036
+coding L=2048 i=13 tokens=2043
+coding L=2048 i=14 tokens=2317
+coding L=2048 i=15 tokens=2318
+coding L=4096 i=0 tokens=4090
+coding L=4096 i=1 tokens=4086
+coding L=4096 i=2 tokens=4078
+coding L=4096 i=3 tokens=4093
+coding L=4096 i=4 tokens=4093
+coding L=4096 i=5 tokens=4088
+coding L=4096 i=6 tokens=4083
+coding L=4096 i=7 tokens=4087
+coding L=4096 i=8 tokens=4077
+coding L=4096 i=9 tokens=4090
+coding L=4096 i=10 tokens=4073
+coding L=4096 i=11 tokens=4088
+coding L=4096 i=12 tokens=4083
+coding L=4096 i=13 tokens=4096
+coding L=4096 i=14 tokens=4096
+coding L=4096 i=15 tokens=4092
+coding L=8192 i=0 tokens=8185
+coding L=8192 i=1 tokens=8182
+coding L=8192 i=2 tokens=8183
+coding L=8192 i=3 tokens=8184
+coding L=8192 i=4 tokens=8191
+coding L=8192 i=5 tokens=8185
+coding L=8192 i=6 tokens=8191
+coding L=8192 i=7 tokens=8183
+coding L=8192 i=8 tokens=8188
+coding L=8192 i=9 tokens=8184
+coding L=8192 i=10 tokens=8174
+coding L=8192 i=11 tokens=8174
+coding L=8192 i=12 tokens=8170
+coding L=8192 i=13 tokens=8174
+coding L=8192 i=14 tokens=8188
+coding L=8192 i=15 tokens=8186
+coding L=8192 i=16 tokens=8190
+coding L=8192 i=17 tokens=8185
+coding L=8192 i=18 tokens=8192
+coding L=8192 i=19 tokens=8190
+coding L=8192 i=20 tokens=8191
+coding L=8192 i=21 tokens=8179
+coding L=8192 i=22 tokens=8191
+coding L=8192 i=23 tokens=8190
+coding L=8192 i=24 tokens=8189
+coding L=8192 i=25 tokens=8191
+coding L=8192 i=26 tokens=8185
+coding L=8192 i=27 tokens=8191
+coding L=8192 i=28 tokens=8189
+coding L=8192 i=29 tokens=8184
+coding L=8192 i=30 tokens=8177
+coding L=8192 i=31 tokens=8189
+coding L=16384 i=0 tokens=16384
+coding L=16384 i=1 tokens=16384
+coding L=16384 i=2 tokens=16370
+coding L=16384 i=3 tokens=16375
+coding L=16384 i=4 tokens=16379
+coding L=16384 i=5 tokens=16376
+coding L=16384 i=6 tokens=16382
+coding L=16384 i=7 tokens=16377
+coding L=16384 i=8 tokens=16382
+coding L=16384 i=9 tokens=16384
+coding L=16384 i=10 tokens=16374
+coding L=16384 i=11 tokens=16383
+coding L=16384 i=12 tokens=16375
+coding L=16384 i=13 tokens=16369
+coding L=16384 i=14 tokens=16379
+coding L=16384 i=15 tokens=16383
+coding L=32768 i=0 tokens=32751
+coding L=32768 i=1 tokens=32768
+coding L=32768 i=2 tokens=32761
+coding L=32768 i=3 tokens=32760
+coding L=32768 i=4 tokens=32765
+coding L=32768 i=5 tokens=32766
+coding L=32768 i=6 tokens=32767
+coding L=32768 i=7 tokens=32766
+coding L=32768 i=8 tokens=32764
+coding L=32768 i=9 tokens=32762
+coding L=32768 i=10 tokens=32766
+coding L=32768 i=11 tokens=32752
+coding L=32768 i=12 tokens=32763
+coding L=32768 i=13 tokens=32768
+coding L=32768 i=14 tokens=32766
+coding L=32768 i=15 tokens=32762
+coding L=65536 i=0 tokens=65528
+coding L=65536 i=1 tokens=65527
+coding L=65536 i=2 tokens=65525
+coding L=65536 i=3 tokens=65530
+coding L=65536 i=4 tokens=65527
+coding L=65536 i=5 tokens=65531
+coding L=65536 i=6 tokens=65536
+coding L=65536 i=7 tokens=65531
+coding L=131072 i=0 tokens=131071
+coding L=131072 i=1 tokens=131058
+coding L=131072 i=2 tokens=131072
+coding L=131072 i=3 tokens=131066
+coding  L=   512 n= 6 tokens min/med/max = 509/512/705
+coding  L=  1024 n=16 tokens min/med/max = 1009/1021/1258
+coding  L=  2048 n=16 tokens min/med/max = 2036/2046/2318
+coding  L=  4096 n=16 tokens min/med/max = 4073/4088/4096
+coding  L=  8192 n=32 tokens min/med/max = 8170/8186/8192
+coding  L= 16384 n=16 tokens min/med/max = 16369/16379/16384
+coding  L= 32768 n=16 tokens min/med/max = 32751/32765/32768
+coding  L= 65536 n= 8 tokens min/med/max = 65525/65530/65536
+coding  L=131072 n= 4 tokens min/med/max = 131058/131071/131072
+DONE

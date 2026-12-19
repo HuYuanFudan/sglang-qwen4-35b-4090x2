@@ -1,0 +1,10 @@
+[dec-ctx] coding L=  1024 pt=  1201 ttft=0.40s decode=310 tok/s accept=10.52 step/s=96.6
+[dec-ctx] coding L=  8192 pt=  8185 ttft=0.55s decode=226 tok/s accept=2.63 step/s=86.2
+[dec-ctx] coding L= 32768 pt= 32751 ttft=2.15s decode=221 tok/s accept=2.60 step/s=85.3
+[dec-ctx] coding L= 65536 pt= 65528 ttft=4.29s decode=301 tok/s accept=3.56 step/s=86.1
+[dec-ctx] coding L=131072 pt=131071 ttft=8.68s decode=278 tok/s accept=3.33 step/s=86.0
+[dec-ctx] chat   L=  1024 pt=  1023 ttft=0.18s decode=281 tok/s accept=3.06 step/s=92.3
+[dec-ctx] chat   L=  8192 pt=  8437 ttft=0.70s decode=203 tok/s accept=2.34 step/s=88.0
+[dec-ctx] chat   L= 32768 pt= 32069 ttft=2.10s decode=344 tok/s accept=4.05 step/s=86.2
+[dec-ctx] chat   L= 65536 pt= 62744 ttft=4.13s decode=228 tok/s accept=2.68 step/s=86.6
+[dec-ctx] chat   L=131072 pt=121252 ttft=8.06s decode=259 tok/s accept=3.06 step/s=85.3
